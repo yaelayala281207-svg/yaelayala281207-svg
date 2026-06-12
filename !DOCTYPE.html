@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Rincón Animal</title>
+
+<script>
+function mostrarJalisco(){
+
+document.getElementById("titulo").innerHTML =
+"🌵 Biodiversidad de Jalisco";
+
+document.getElementById("foto").src =
+"jalisco.jpg";
+
+document.getElementById("desc").innerHTML =
+"Jalisco es uno de los estados con mayor biodiversidad de México. Cuenta con bosques, selvas, manglares, montañas, costas y áreas naturales protegidas que albergan miles de especies.";
+
+document.getElementById("hab").innerHTML =
+"Bosques templados, selvas tropicales, manglares, zonas costeras y montañas.";
+
+document.getElementById("ali").innerHTML =
+"Gran variedad de ecosistemas que sustentan cadenas alimenticias complejas.";
+
+document.getElementById("dato").innerHTML =
+"En Jalisco habitan más de 7,000 especies de plantas y animales.";
+}
+function cambiarAnimal(nombre, imagen, descripcion, habitat, alimentacion, dato) {
+document.getElementById("titulo").innerHTML = nombre;
+document.getElementById("foto").src = imagen;
+document.getElementById("desc").innerHTML = descripcion;
+document.getElementById("hab").innerHTML = habitat;
+document.getElementById("ali").innerHTML = alimentacion;
+document.getElementById("dato").innerHTML = dato;
+}
+</script>
+
+</head>
+
+<body style="
+margin:0;
+font-family:Arial;
+background-image:url('fondo.jpg');
+background-size:cover;
+background-attachment:fixed;
+">
+
+<!-- CAPA OSCURA -->
+<table width="100%" height="100%" style="background:rgba(0,0,0,0.6);">
+
+<tr>
+<td>
+
+<!-- HOJAS DECORATIVAS -->
+<img src="hojas.png" width="200" style="position:absolute; top:0; left:0; opacity:0.3;">
+<img src="hojas.png" width="200" style="position:absolute; bottom:0; right:0; opacity:0.3;">
+
+<!-- TABLA PRINCIPAL -->
+<table width="95%" align="center" cellpadding="20">
+
+<!-- HEADER -->
+<tr>
+<td colspan="2" align="center" style="
+background:linear-gradient(#1b5e20,#66bb6a);
+color:white;
+padding:30px;
+border-radius:20px;
+">
+
+<font size="7" style="text-shadow:3px 3px 15px black;">
+<b>🐾 RINCÓN ANIMAL 🌿</b>
+</font>
+
+<br>
+
+<font size="4">Explora el mundo de los animales</font>
+
+</td>
+</tr>
+
+<tr>
+
+<!-- MENÚ -->
+<td width="25%" valign="top">
+
+<table width="100%" cellpadding="12" bgcolor="white" style="border-radius:15px;">
+
+<tr><td align="center"><b style="color:#2e7d32;">🌿 MENÚ</b></td></tr>
+
+<tr><td>
+<button onclick="cambiarAnimal('Jirafa','jirafa.jpg','La jirafa es el animal más alto del mundo.','África','Hojas','Lengua larga')" style="width:100%;">🦒 Jirafa</button>
+</td></tr>
+
+<tr><td>
+<button onclick="cambiarAnimal('León','leon.jpg','El león es el rey de la selva.','África','Carne','Ruge fuerte')" style="width:100%;">🦁 León</button>
+</td></tr>
+
+<tr><td>
+<button onclick="cambiarAnimal('Elefante','elefante.jpg','El elefante es el más grande terrestre.','África','Plantas','Gran memoria')" style="width:100%;">🐘 Elefante</button>
+</td></tr>
+
+<tr><td>
+<button onclick="cambiarAnimal('Cebra','cebra.jpg','La cebra tiene rayas únicas.','África','Hierba','Todas diferentes')" style="width:100%;">🦓 Cebra</button>
+</td></tr>
+
+<tr><td>
+<button onclick="cambiarAnimal('Venado','venado.jpg','El venado es ágil y herbívoro.','Bosques','Hierbas','Corre muy rápido')" style="width:100%;">🦌 Venado</button>
+</td></tr>
+
+<tr><td>
+<button onclick="mostrarJalisco()" style="width:100%;">
+🌵 Jalisco
+</button>
+</td></tr>
+
+</table>
+
+</td>
+
+<!-- CONTENIDO -->
+<td width="75%" valign="top">
+
+<table width="100%" cellpadding="20" bgcolor="white" style="border-radius:15px;">
+
+<tr>
+<td>
+<font size="6" color="#2e7d32">
+<b id="titulo">Jirafa</b>
+</font>
+</td>
+</tr>
+
+<tr>
+<td>
+
+<table width="100%">
+<tr>
+
+<!-- IMAGEN CON ZOOM -->
+<td width="50%" align="center">
+
+<img id="foto" src="jirafa.jpg" width="380"
+
+onmouseover="this.style.transform='scale(1.1) rotate(1deg)'"
+onmouseout="this.style.transform='scale(1)'"
+
+style="
+border-radius:20px;
+box-shadow:0px 10px 25px rgba(0,0,0,0.4);
+transition:0.4s;
+">
+
+</td>
+
+<!-- INFO -->
+<td width="50%" valign="top">
+
+<table width="100%" cellpadding="12">
+
+<tr>
+<td bgcolor="#dcedc8" style="border-radius:12px;">
+<b>📝 Descripción</b><br>
+<span id="desc">La jirafa es el animal más alto del mundo.</span>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#b3e5fc" style="border-radius:12px;">
+<b>🌍 Hábitat</b><br>
+<span id="hab">África</span>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#ffe0b2" style="border-radius:12px;">
+<b>🍃 Alimentación</b><br>
+<span id="ali">Hojas</span>
+</td>
+</tr>
+
+<tr>
+<td bgcolor="#f8bbd0" style="border-radius:12px;">
+<b>⭐ Dato curioso</b><br>
+<span id="dato">Lengua larga</span>
+</td>
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- EXTRA -->
+<tr>
+<td>
+
+<table width="100%" cellpadding="10">
+<tr>
+
+<td width="50%" bgcolor="#e8f5e9" style="border-radius:12px;">
+🌿 <b>Ecosistema</b><br>
+Selvas, bosques y sabanas donde viven los animales.
+</td>
+
+<td width="50%" bgcolor="#f1f8e9" style="border-radius:12px;">
+🐾 <b>Importancia</b><br>
+Los animales ayudan a mantener el equilibrio natural.
+</td>
+
+<!-- BIODIVERSIDAD DE JALISCO -->
+
+<tr>
+<td>
+
+<table width="100%" cellpadding="12"
+bgcolor="white"
+style="border-radius:15px;
+margin-top:20px;">
+
+<tr>
+<td colspan="5" align="center"
+style="
+background:linear-gradient(#1b5e20,#66bb6a);
+color:white;
+padding:20px;
+font-size:30px;
+border-radius:12px;">
+🌵 Biodiversidad de Jalisco 🐾
+</td>
+</tr>
+
+<tr>
+<td colspan="5" bgcolor="#f1f8e9">
+
+<b>Información general:</b><br><br>
+
+Jalisco se localiza en el occidente de México y es considerado uno de los estados con mayor riqueza biológica del país. Posee ecosistemas muy diversos que incluyen bosques de pino y encino, selvas secas, manglares, costas del Océano Pacífico y montañas de la Sierra Madre Occidental.
+
+<br><br>
+
+<b>Fauna representativa:</b>
+
+</td>
+</tr>
+
+<tr bgcolor="#c8e6c9">
+<th>Grupo</th>
+<th>Nombre común</th>
+<th>Nombre científico</th>
+<th>Significado</th>
+<th>Población aprox.</th>
+</tr>
+
+<tr bgcolor="#f1f8e9">
+<td>🦌 Mamífero</td>
+<td>Venado cola blanca</td>
+<td><i>Odocoileus virginianus</i></td>
+<td>Diente hueco de Virginia</td>
+<td>Más de 100,000</td>
+</tr>
+
+<tr bgcolor="#e8f5e9">
+<td>🐊 Reptil</td>
+<td>Cocodrilo americano</td>
+<td><i>Crocodylus acutus</i></td>
+<td>Cocodrilo de hocico agudo</td>
+<td>15,000</td>
+</tr>
+
+<tr bgcolor="#f1f8e9">
+<td>🦅 Ave</td>
+<td>Águila real</td>
+<td><i>Aquila chrysaetos</i></td>
+<td>Águila dorada</td>
+<td>Menos de 500 en México</td>
+</tr>
+
+<tr bgcolor="#e8f5e9">
+<td>🐋 Acuático</td>
+<td>Ballena jorobada</td>
+<td><i>Megaptera novaeangliae</i></td>
+<td>Gran ala de Nueva Inglaterra</td>
+<td>80,000</td>
+</tr>
+
+<tr bgcolor="#f1f8e9">
+<td>🦋 Insecto</td>
+<td>Mariposa monarca</td>
+<td><i>Danaus plexippus</i></td>
+<td>Gobernante errante</td>
+<td>Millones</td>
+</tr>
+
+<tr>
+<td colspan="5" bgcolor="#e8f5e9">
+
+<b>Importancia de la biodiversidad:</b><br>
+
+La biodiversidad de Jalisco contribuye a la conservación de los ecosistemas, la regulación del clima, la producción de oxígeno, el turismo ecológico y el mantenimiento del equilibrio natural.
+
+</td>
+</tr>
+
+</table>
+
+</td>
+</tr>
+
+</tr>
+</table>
+
+</td>
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
+</td>
+</tr>
+
+</table>
+
+</body>
+</html>
+
